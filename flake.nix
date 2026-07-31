@@ -52,7 +52,7 @@
         # `unpackPhase` into the build directory, then again into $out. On a
         # nixpkgs-sized tree those two copies dominate everything else.
         pkgs.stdenvNoCC.mkDerivation {
-          name = "nixpkgs-${nixpkgsVersion { inherit nixpkgs patches; }}";
+          name = "source";
           src = nixpkgs;
 
           inherit patches;
